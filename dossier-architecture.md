@@ -385,7 +385,7 @@ Certains flux internes sont présenté ici, au cas où l'hébergement des bases 
 ### Cartographie des flux
 
 | Nom du flux | Protocole | Sens | Volumetrie par jour| plage de service | Chiffrement | Type de contenu |
-|-------------|-----------|------|-----|--------|--------|
+|-------------|-----------|------|-----|--------|--------|--------|
 |    F1       | HTTP(S)   | IN   |  48 | 7j/7 24h/24 | SSL | Text |
 |    F2       | HTTP(S)   | IN   |  172800 | 7j/7 24h/24 | SSL | Text / octet-stream |
 |    F3       | SMTP   | IN   |  ?? | 7j/7 24h/24 | SSL | Text |
