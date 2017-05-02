@@ -35,7 +35,7 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
 
  - Modifier son n° de téléphone et son mail
  - Visualiser et modifier les textes affichés sur le site
- - Pour chaque message un lien est proposé vers « Google traduction »
+ - Pour chaque message un lien est proposé vers "Google traduction"
  - Sélectionner la langue à traiter
  - Possibilité de taguer  certains termes car traduction inutile (terme pour exploitant, et techniques)
 
@@ -82,10 +82,10 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
  - Modifier son n° de téléphone et son mail
  - Visualisation des alarmes en cours 
  - Consultation des indicateurs sur 1j, 7j, 1 mois, 3mois et depuis l’origine
-     + # Admin, # Resp ,# AS, # Béné.
-     + # Cx, # Echec Cx 
-     + # d’alertes enregistrée (Total)
-     + # Chgt doc, # Supp doc, # Doc et 
+     + Admin, Resp ,AS, Béné.
+     + Cx, Echec Cx 
+     + d’alertes enregistrée (Total)
+     + Chgt doc, Supp doc, Doc et 
      + Volume doc et base de données en  Mo et en %
  - Identification des fichiers en trop et suppression
  - Possibilité de contrôler si présence des miniatures des fichiers PDF
