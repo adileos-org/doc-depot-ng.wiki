@@ -33,14 +33,3 @@ composer require knplabs/knp-paginator-bundle
 ```
 
 
-
-## Fonctionnalités de stockage
-
-
-Le bénéficiaire doit pouvoir 
-
-  - choisir son fournisseur de stockage (un fournisseur, ou bien la solution locale si cette solution est disponible)
-      + il faudra informer l'utilisateur via le site des différentes conditions, limites et options des différentes solutions.
-  - choisir son dossier par défaut via l'interface du fournisseur (si disponible, sinon pas appel de l'API)
-  - s'authentifier via un mécanisme moderne d'authentification (OAuth, autres).
-  - 

@@ -1,7 +1,34 @@
 
-# Listes des fonctionnalités
+<!-- MarkdownTOC -->
+
+- Description et changements vis à vis des l'actuelle version
+- Listes des fonctionnalités du Front Office
+    - Acteur Social et bénéficiaires
+    - Responsable de structure sociale
+    - Acteur social
+    - Bénéficiaire
+- Listes des fonctionnalités du Back Office
+    - Profil Traducteur
+    - Profil Fonctionnel
+    - Profil Formateur
+    - Profil Administrateur
+    - Exploitant
+    - Technique
+    - Sécurité
+
+<!-- /MarkdownTOC -->
+
+# Description et changements vis à vis des l'actuelle version
+
+Une séparation a étyé faite entre les cas d'usages réservés aux différents publics d'utilisateurs.
+
+On peut considérer que les repsonsables, acteurs sociaux et bénéficiaires sont le public privilégié de la solution.
+Les autres types d'utilisateurs (traducteur, focntionnel, formateur , administrateur) sont des profils de type support.
+
+
+# Listes des fonctionnalités du Front Office
  
-## 3.1 Tous
+## Acteur Social et bénéficiaires
 
  - Accès au portail via l’URL adileos.org depuis la France et le Canada uniquement 
  - Accès au portail avec navigateur Firefox et IE
@@ -22,7 +49,8 @@
  - En pied de page on peut choisir une autre langue d’affichage (français, anglais, espagnol, italien, russe)
  - Après connexion, on propose systématiquement un lien vers « Alerte grand froid »
 
-## 3.2 Récupération Identifiant
+
+### Récupération Identifiant
 
  - Si Acteur social  ou Responsable et existence d’un mail, renvoi  du lien pour réinitialiser le mot de passe par mail
      + Dans le mail possibilité de signaler que la demande ne provient pas du propriétaire du compte.
@@ -31,84 +59,9 @@
  - Les liens de réinitialisation sont aussi affichés en clair pour être copiés dans la barre d’adresse du navigateur 
 Pour bénéficiaire voir paragraphe dédié au bénéficiaire
 
-## 3.3 Profil Traducteur
 
- - Modifier son n° de téléphone et son mail
- - Visualiser et modifier les textes affichés sur le site
- - Pour chaque message un lien est proposé vers "Google traduction"
- - Sélectionner la langue à traiter
- - Possibilité de taguer  certains termes car traduction inutile (terme pour exploitant, et techniques)
-
-## 3.4 Profil Fonctionnel
-
- - Visualisation des alarmes en cours 
- - Modifier son n° de téléphone et son mail
- - Gérer la liste des bugs (filtrage et modification)
- - Réception d’un mail si création, d’un bug, d’une demande « nous contacter » 
-
-## 3.5 Profil Formateur
-
- - Visualisation des alarmes en cours 
- - Modifier son n° de téléphone et son mail
- - Peut réinitialiser le mot de passe de tous les comptes de formation 
- - Peut définir le mot de passe par défaut
- - Peut réinitialiser tous les comptes de formation    (initialisation mdp, initialisation n° téléphone et mail, purge des notes, rdv,  dde_access et de l’historique, référents de confiance, etc) et réinitialise les référents de confiance
-
-## 3.6 Profil Administrateur 
-
- - A la connexion de l’administrateur, envoi d’un mail d’info dans la boite mail de l’administrateur
- -  Visualisation des alarmes en cours 
- - Modifier son n° de téléphone et son mail
- - Créer une structure sociale
- - Attribuer des droits d’accès sans code sur certains papiers administratifs 
- - Visualiser les structures sociales
- - Supprimer une structure sociale, mais cela ne supprime pas les responsables et acteurs sociaux.
- - Liste des tous les comptes utilisateurs  sauf mot de passe 
- - Créer un responsable 
- - Si compte non finalisé, possibilité de renvoyer le mail (lien à côté du nom)
- - Visualiser les responsables avec leurs identifiants
- - Affecter un responsable à une ou plusieurs structures 
- - Rechercher un responsable sur son nom, prénom, date de naissance (mais pas sur la structure sociale)
- - Supprimer un responsable d’une structure sociale après confirmation 
- - Listage de tous les membres d'une structure sociale et possibilité de visualiser sans mot de passe  les "justificatifs" des AS
- - Si connexion en tant qu’administrateur un mail est envoyé au gestionnaire de site pour l’en informer (sauf si reconnexion après dépassement time out)
- - Consulter son historique de connexion et déconnexion 
- - Peut créer des utilisateurs avec profil Exploitant ou Fonctionnel
- - Peut prendre le profil Exploitant, Formateur ou Fonctionnel
-
-## 3.7 Exploitant
-
- - A la connexion de l’exploitant, envoi d’un mail d’info dans la boite mail de l’administrateur
- - Modifier son n° de téléphone et son mail
- - Visualisation des alarmes en cours 
- - Consultation des indicateurs sur 1j, 7j, 1 mois, 3mois et depuis l’origine
-     + Admin, Resp ,AS, Béné.
-     + Cx, Echec Cx 
-     + d’alertes enregistrée (Total)
-     + Chgt doc, Supp doc, Doc et 
-     + Volume doc et base de données en  Mo et en %
- - Identification des fichiers en trop et suppression
- - Possibilité de contrôler si présence des miniatures des fichiers PDF
- - Consultation de l’historique des logs technique et fonctionnel avec possibilité de filtrage
- - Consultation de l’historique des log techniques détaillés pour le jour en cours et la veille
- - Identification des fichiers manquant et régénération du fichier « chi » si nécessaire
- - L’exploitant peut forcer le mot de passe d’un compte
- - Peut consulter et modifier les paramètres systèmes et les données de configuration 
- - Possibilité de faire une sauvegarde des sources et backup des tables
- - Lecture des fichiers détaillés du jour ou de la veille
- - Permet de forcer l’envoi du sms de supervision
- - Permet de d’activer ou désactiver la fonction Sms2mail (mode manuel)
- - Permet de visualiser sans mot de passe les alarmes, les indicateurs et les derniers événements fonctionnels et techniques 
- - Peut envoyer un sms de test à n'importe quel numéro
- - Les numéros de téléphone et messages pour la formation sont paramétrables
- - Possibilité de prendre le profil d’un utilisateur (uniquement en visualisation) avec indication à côté du nom
- - Réception SMS sur alerte supervision SMS (1 seul numéro téléphone)
- - Liste des tables SQL et possibilité de passer des commandes SQL
-     + Lien direct pour de visualiser les tables et pour réaliser la sauvegarde de toutes les tables
-     + Backup systématique des tables manipulées (hors select)
-     + Requêtes autres que Select doivent être associées à un mot de passe
  
-## 3.8 Responsable
+## Responsable de structure sociale
 
  - Affichage Logo structure sociale si existante
  - Modifier son n° de téléphone pro et son mail pro 
@@ -133,7 +86,7 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
  - Peut prendre le profil d’Acteur social
 
  
-## 3.9 Acteur social 
+## Acteur social 
  - Modifier son n° de téléphone pro et son mail pro
  - Visualise adresse, n° de téléphone et  mail de sa structure sociale ainsi que les noms et prénoms des responsables de sa structure sociale
  - Visualisation de son état si inactif 
@@ -168,7 +121,7 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
  - Possibilité de lister ses collègues acteurs sociaux (et leur état actif ou inactif) ainsi que les responsables vis-à-vis de doc-depot
  - On visualise les fonctions FISSA disponibles pour la structure
 
-## 3.10    Bénéficiaire
+## Bénéficiaire
 
  - Modifier son n° de téléphone et son mail
  - Modifier sa domiciliation postale, soit une structure sociale déjà enregistrée (pas de saisie d’adresse) soit saisie d’une adresse libre
@@ -209,8 +162,113 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
      + Les SMS ne sont envoyés qu’entre 6h à 20h
      + Affichage dans la page principale  pendant un mois des SMS envoyés avec indication de celui qui l’a saisi
 
+### Fonctionnalités d'authentification
+<div style="background-color:rgb(240,0,0)">
+
+Le bénéficiaire doit pouvoir 
+
+  - choisir son fournisseur d'authentification (un fournisseur, ou bien la solution locale si cette solution est disponible)
+      + il faudra informer l'utilisateur via le site des différentes conditions, limites et options des différentes solutions.
+  - si le fournisseur est identifié comme fournisseur de stockage proposer son utilisation pour le stockage en tant que fournisseur par défaut
+
+</div>
+
+
+### Fonctionnalités de stockage
+<div style="background-color:rgb(240,0,0)">
+
+Le bénéficiaire doit pouvoir 
+
+  - choisir son fournisseur de stockage (un fournisseur, ou bien la solution locale si cette solution est disponible)
+      + il faudra informer l'utilisateur via le site des différentes conditions, limites et options des différentes solutions.
+  - choisir son dossier par défaut via l'interface du fournisseur (si disponible, sinon pas appel de l'API)
+  - si le fournisseurs de stockage n'est pas celui qui est utilisé pour l'authentification, authentifier l'utilisateur via un mécanisme moderne d'authentification (OAuth, autres).
+  - une fois stocké, chaque document doit être référencé dans la base de données sous la forme d'un ou plusieurs liens (liens privé, lien public)
+
+</div>
+
+# Listes des fonctionnalités du Back Office
+
+
+## Profil Traducteur
+
+ - Modifier son n° de téléphone et son mail
+ - Visualiser et modifier les textes affichés sur le site
+ - Pour chaque message un lien est proposé vers "Google traduction"
+ - Sélectionner la langue à traiter
+ - Possibilité de taguer  certains termes car traduction inutile (terme pour exploitant, et techniques)
+
+## Profil Fonctionnel
+
+ - Visualisation des alarmes en cours 
+ - Modifier son n° de téléphone et son mail
+ - Gérer la liste des bugs (filtrage et modification)
+ - Réception d’un mail si création, d’un bug, d’une demande « nous contacter » 
+
+## Profil Formateur
+
+ - Visualisation des alarmes en cours 
+ - Modifier son n° de téléphone et son mail
+ - Peut réinitialiser le mot de passe de tous les comptes de formation 
+ - Peut définir le mot de passe par défaut
+ - Peut réinitialiser tous les comptes de formation    (initialisation mdp, initialisation n° téléphone et mail, purge des notes, rdv,  dde_access et de l’historique, référents de confiance, etc) et réinitialise les référents de confiance
+
+## Profil Administrateur 
+
+ - A la connexion de l’administrateur, envoi d’un mail d’info dans la boite mail de l’administrateur
+ - Visualisation des alarmes en cours 
+ - Modifier son n° de téléphone et son mail
+ - Créer une structure sociale
+ - Attribuer des droits d’accès sans code sur certains papiers administratifs 
+ - Visualiser les structures sociales
+ - Supprimer une structure sociale, mais cela ne supprime pas les responsables et acteurs sociaux.
+ - Liste des tous les comptes utilisateurs  sauf mot de passe 
+ - Créer un responsable 
+ - Si compte non finalisé, possibilité de renvoyer le mail (lien à côté du nom)
+ - Visualiser les responsables avec leurs identifiants
+ - Affecter un responsable à une ou plusieurs structures 
+ - Rechercher un responsable sur son nom, prénom, date de naissance (mais pas sur la structure sociale)
+ - Supprimer un responsable d’une structure sociale après confirmation 
+ - Listage de tous les membres d'une structure sociale et possibilité de visualiser sans mot de passe  les "justificatifs" des AS
+ - Si connexion en tant qu’administrateur un mail est envoyé au gestionnaire de site pour l’en informer (sauf si reconnexion après dépassement time out)
+ - Consulter son historique de connexion et déconnexion 
+ - Peut créer des utilisateurs avec profil Exploitant ou Fonctionnel
+ - Peut prendre le profil Exploitant, Formateur ou Fonctionnel
+
+## Exploitant
+
+ - A la connexion de l’exploitant, envoi d’un mail d’info dans la boite mail de l’administrateur
+ - Modifier son n° de téléphone et son mail
+ - Visualisation des alarmes en cours 
+ - Consultation des indicateurs sur 1j, 7j, 1 mois, 3mois et depuis l’origine
+     + Admin, Resp ,AS, Béné.
+     + Cx, Echec Cx 
+     + d’alertes enregistrée (Total)
+     + Chgt doc, Supp doc, Doc et 
+     + Volume doc et base de données en  Mo et en %
+ - Identification des fichiers en trop et suppression
+ - Possibilité de contrôler si présence des miniatures des fichiers PDF
+ - Consultation de l’historique des logs technique et fonctionnel avec possibilité de filtrage
+ - Consultation de l’historique des log techniques détaillés pour le jour en cours et la veille
+ - Identification des fichiers manquant et régénération du fichier « chi » si nécessaire
+ - L’exploitant peut forcer le mot de passe d’un compte
+ - Peut consulter et modifier les paramètres systèmes et les données de configuration 
+ - Possibilité de faire une sauvegarde des sources et backup des tables
+ - Lecture des fichiers détaillés du jour ou de la veille
+ - Permet de forcer l’envoi du sms de supervision
+ - Permet de d’activer ou désactiver la fonction Sms2mail (mode manuel)
+ - Permet de visualiser sans mot de passe les alarmes, les indicateurs et les derniers événements fonctionnels et techniques 
+ - Peut envoyer un sms de test à n'importe quel numéro
+ - Les numéros de téléphone et messages pour la formation sont paramétrables
+ - Possibilité de prendre le profil d’un utilisateur (uniquement en visualisation) avec indication à côté du nom
+ - Réception SMS sur alerte supervision SMS (1 seul numéro téléphone)
+ - Liste des tables SQL et possibilité de passer des commandes SQL
+     + Lien direct pour de visualiser les tables et pour réaliser la sauvegarde de toutes les tables
+     + Backup systématique des tables manipulées (hors select)
+     + Requêtes autres que Select doivent être associées à un mot de passe
+
  
-## 3.11    Technique   
+## Technique   
  - Purge des fichiers temporaires après 2 minutes
  - Envoi au gestionnaire en fin de journée (19h) des logs techniques et fonctionnels depuis 24h
  - Purge du log des cx et échec cx au-delà de 3 mois à minuit
@@ -225,7 +283,7 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
      + Envoi mail d’alerte si message de supervision non revenu au bout de 10 min.
      + Envoi toutes les heures si alertes supervision SMS en cours 
 
-## 3.12    Sécurité
+## Sécurité
 
  - T318 : vérification que le fichier accédé est bien autorisé par l’utilisateur 
  - T321: envoi SMS d'alerte vers exploitant si seuil max de temporisation sur échec connexion atteint 
@@ -235,3 +293,5 @@ Pour bénéficiaire voir paragraphe dédié au bénéficiaire
      + La temporisation est remise à zéro sur la bonne saisie de l’identifiant/mot de passe
      + La temporisation vaut au maximum 120 sec
      + La temporisation est décrémentée de 1 sec toutes les 15 sec (en 1/2h la temporisation repasse à 0)
+
+

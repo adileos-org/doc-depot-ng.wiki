@@ -357,18 +357,13 @@ Le serveur a pour rôle :
  - de mettre à disposition les ressource statiques de l'application.
  - d'assurer le traitements de requ^^etes et de les addresser au moteur PHP
 
-####  Moteur PHP (C)
+####  Application Front Office Doc-Depot (C)
 
 Le moteur PHP exécute les fichiers PHP et se charge de faire le rendu HTML.
 
 ####  Module Gestion documents (D)
 
 Ce module fonctionnel est un regroupement des fonctionnalités de chiffrement, de gestion des droits, des méta données des documents ainsi que de leur stockage sur disque.
-
-####  Module Exploitation applicative (E)
-
-Ce module fonctionnel est un regroupement des fonctionnalités de services témoins à la bonne tenue des services liés aux SMS et Emails .
-il comprend aussi les fonctionnalités de qualité de données et de mise à jour de celles-ci.
 
 ####  Application Sendmail (F)
 
@@ -382,6 +377,16 @@ Entrepose toutes les données relatives aux comptes utilisateurs, données de st
 ####  Entrepot de méta-données de documents (H)
 
 Entrepose les méta-données  liés aux document déposés via l'application doc-depot. Ces méta-données consistent à la définition des droits associés aux document, aux références de stockage, aux natures des documnets (type MIME).
+
+####  Application Back Office (I)
+
+Entrepose les méta-données  liés aux document déposés via l'application doc-depot. Ces méta-données consistent à la définition des droits associés aux document, aux références de stockage, aux natures des documnets (type MIME).
+
+
+####  Module Exploitation applicative (E)
+
+Ce module fonctionnel est un regroupement des fonctionnalités de services témoins à la bonne tenue des services liés aux SMS et Emails .
+il comprend aussi les fonctionnalités de qualité de données et de mise à jour de celles-ci.
 
 
 ### Données de référence et données échangées
