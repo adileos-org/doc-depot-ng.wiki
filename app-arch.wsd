@@ -1,0 +1,33 @@
+@startuml
+
+component DocDepot{
+	component SiteBundle{
+		package ActeurSocial {
+			interface getUserInfo
+			interface getListBeneficiaires
+			interface getListActeurSocial
+			interface addBeneficiaire
+		}
+
+		package Beneficiaire {
+			interface getUserInfo
+			interface getListActeurSocial
+			interface getListActeurConfiance
+		}
+
+		package Responsable {
+			interface getUserInfo
+			interface addActeurSocial
+			interface getListActeurConfiance
+		}
+	}
+
+	component StorageBundle{
+		package managePreference{
+			interface setStorageProvider
+		}
+		interface addDocumentToStorageProvider
+	}
+	
+}
+@enduml
