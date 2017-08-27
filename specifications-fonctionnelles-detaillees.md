@@ -20,10 +20,13 @@
 
 # Description et changements vis à vis des l'actuelle version
 
-Une séparation a étyé faite entre les cas d'usages réservés aux différents publics d'utilisateurs.
+Une séparation a été faite entre les cas d'usages réservés aux différents publics d'utilisateurs.
 
-On peut considérer que les repsonsables, acteurs sociaux et bénéficiaires sont le public privilégié de la solution.
-Les autres types d'utilisateurs (traducteur, focntionnel, formateur , administrateur) sont des profils de type support.
+On peut considérer que les responsables, acteurs sociaux et bénéficiaires sont le public privilégié de la solution.
+Les autres types d'utilisateurs (traducteur, fonctionnel, formateur , administrateur) sont des profils de type support.
+
+
+Un début de digramme de use cases a été faite sur la page [use-cases.md](use-cases.md)
 
 
 # Listes des fonctionnalités du Front Office

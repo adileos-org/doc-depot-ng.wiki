@@ -2,17 +2,33 @@
 
 component DocDepot{
 	component SiteBundle{
+
 		package ActeurSocial {
-			interface getUserInfo
-			interface getListBeneficiaires
-			interface getListActeurSocial
-			interface addBeneficiaire
+		
+			interface getActeursocialAction <<GET REST>>
+			interface newActeursocialAction <<PUT REST>>
+			interface deleteActeursocialAction <<DELETE REST>>
+			interface editActeursocialAction <<POST REST>>
+
+			package RelationConfiance {
+				interface getBeneficiairesAction <<GET REST>>
+				interface newBeneficiairesAction <<PUT REST>>
+				interface deleteActeursocialAction <<DELETE REST>>
+				interface newBeneficiairesAction <<POST REST>>
+			}
 		}
 
 		package Beneficiaire {
-			interface getUserInfo
-			interface getListActeurSocial
-			interface getListActeurConfiance
+			interface getBeneficiairesAction <<GET REST>>
+			interface newBeneficiairesAction <<PUT REST>>
+			interface deleteBeneficiairesAction <<DELETE REST>>
+			interface editBeneficiairesAction <<POST REST>>
+			package Document {
+				interface addDocumentToStorage
+				interface removeDocumentToStorage
+				interface promoteDocumentAccess
+				interface revokeDocumentAccess
+			}
 		}
 
 		package Responsable {
@@ -25,8 +41,16 @@ component DocDepot{
 	component StorageBundle{
 		package managePreference{
 			interface setStorageProvider
+			interface setStoragePreferences
+			note on left : "les preferences permettent de configurer le type de partage préféré (par lien document ou par email)"
 		}
 		interface addDocumentToStorageProvider
+		interface getPublicLinkForDocumentAccess
+		note on left :  "l'accès au document se fait par un lien"
+		interface getInfoForDocumentAccess
+		note on left :  "l'accès au document est composé d'informations (date limite d'utilisation)"
+		interface getPublicStoreForDocumentAccess
+		note on left :  "l'accès au document se fait en utilisant un email par le biais d'un accès à un espace réservé aux partages, accessible par un lien"
 	}
 	
 }

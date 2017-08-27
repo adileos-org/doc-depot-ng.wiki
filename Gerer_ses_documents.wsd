@@ -1,0 +1,27 @@
+Gérer ses documents
+===================
+
+@startuml
+participant Beneficiaire
+participant System
+
+Beneficiaire -> System :  "cliquer sur ajouter un document"
+Beneficiaire <-- System : "affiche le formulaire d'upload"
+alt si le navigateur permet le mode photo
+Beneficiaire -> System : "clique sur le type de dépot (fichier ou photo)"
+	opt mode Photo
+		Beneficiare -> System :  "prend la photo"
+		System -> System :  "upload la photo"
+	end
+else mode Fichier
+	Beneficiaire -> System : "renseigne le chemin du document"
+	System -> System :  "upload le document"
+end 
+System -> System : "controle elementaire du fichier (taille, extensions interdites)"
+alt des erreurs existent
+	System -> Beneficiaire : "affiche les erreurs"
+else
+	System -> Beneficiaire : "afficher le message que le fichier est bien stocké"
+	System -> Beneficiaire : "afficher les actions possibles autour du document (partage, diffuser, déplacer, supprimer) "
+end
+@enduml
