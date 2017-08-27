@@ -26,7 +26,7 @@ On peut considérer que les responsables, acteurs sociaux et bénéficiaires son
 Les autres types d'utilisateurs (traducteur, fonctionnel, formateur , administrateur) sont des profils de type support.
 
 
-Un début de digramme de use cases a été faite sur la page [use-cases.md](use-cases.md)
+Un début de digramme de use cases a été faite sur la page [use-cases](use-cases)
 
 
 # Listes des fonctionnalités du Front Office
