@@ -37,6 +37,9 @@ DAT DOC DEPOT
 
 [doc de reference](D:\Profiles\fgontier\Documents\DPI\DAT CASTOR V2.0 - COMPOSANT M01 - V0.10.doc)
 
+[notes d'architecture](notes-architecture)
+
+
 ---
 
 # Description générale
@@ -324,14 +327,19 @@ N/A
 
 ### Schemas d'Architecture fonctionnelle et applicative
 
-![DD-Arch-Fonc.png](DD-Arch-Fonc.png)
+![DD-Arch-Fonc.svg](DD-Arch-Fonc.svg)
 
 
 #### Schemas d'Architecture logicielles
 
-![DD-Arch-App.png](DD-Arch-App.png)
+![DD-Arch-App.svg](DD-Arch-App.svg)
 
 > TODO: reprendre les termes de JMC sur TTT_mail ainsi que les autres fonctionnalités (FISSA? etc...)
+
+
+##### Description du schéma
+
+Une distinction doit être menée entre les __modules applicatifs__ et les __plugins__ : les modules applicatifs sont des briques non optionnels composant la solution finale, sans ces briques les fonctionnalité de base de l'application n'auraient pas d'appui. Les plugins sont par contre, des modules qui viennent enrichir le métier de l'application. Ces modules viennent s'appuyer sur les modules applicatifs.
 
 
 Note : le rôle d'exploitatn applicatif n'est pas à confondre avec celui de l'exploitant de la solution d'hébergement :  l'exploitation applicatif a pour seul rôle la bonne gestion des processus applicatif. Il gère les alarmes applicatives (et non pas les alarmes issues de l'infrastructurer) et des problèmes inhérents à la qualité des données.
@@ -573,7 +581,7 @@ Il n'y a pas d'autres composants à l'heure actuelle qui assure l'authentificati
 
 ### Schemas d'Architecture technique
 
-![DD-Arch-Tech.png](DD-Arch-Tech.png)
+![DD-Arch-Tech.svg](DD-Arch-Tech.svg)
 
 #### Schemas d'Architecture technique de secours à froid
 

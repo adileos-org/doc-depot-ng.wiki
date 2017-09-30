@@ -1,0 +1,11 @@
+@startuml
+package StructureService {
+
+	class StructureService {
+
+	}
+}
+
+
+StructureService ..> BeneficiaireService[[BeneficiaireService.svg]]
+@enduml

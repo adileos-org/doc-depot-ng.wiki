@@ -9,13 +9,16 @@ rectangle front-office {
 
 	rectangle ActeurSocialOffice {
 		
-		(Gérer son répertoire de bénéficiaires) as (manager_benef)
+		(Gérer son répertoire de bénéficiaires) as (manager_own_benef)
 		ActeurSocial -> (manager_benef)
-		ActeurSocial -> (Gérer les passages des bénficiaires)
+		(manager_own_benef) .> manager_benef : extends
+		(Accéder au répertoire des bénéficiaires de la structure) as (manager_benef)
+		ActeurSocial -> (Gérer les passages des bénéficiaires)
 		ActeurSocial -> (Gérer les animations)
 		(Accéder aux document d un bénéficiaire) as (acces_doc_benef)
+		(Demande l'accès à certains documents d'un bénéficiaire) as (request_for_access_doc_benef)
 		(acces_doc_benef) .> (manager_benef) : extends 
-
+		ActeurSocial -> (request_for_access_doc_benef)
 
 	}
 

@@ -1,0 +1,122 @@
+vue-realisation
+
+@startuml
+
+skinparam linetype polyline
+left to right direction
+'node browser {
+''    node Page {
+''        package javascript
+''        package Ajax
+''        package DOM
+''    }
+''}
+
+'node server {
+    
+''    node HTTP_SERVER {
+''        package StaticResources
+''    }
+''    node PHP_SERVER {
+        
+        
+            
+        package StorageBundle {
+            component DocDepotStorageBundle
+        }
+
+        package AuthBundle {
+            component UserService
+            component FOSOAuthServerBundle
+            note left of FOSOAuthServerBundle : "serveur d'authentification"
+        }
+    
+
+''         package SiteBundle {
+''            component Controller
+''        }
+
+        package ApiBundle {
+            component FOSRestBundle
+            note left of FOSRestBundle : "Gestion des requetes et rendu selon l'extension (json, xml, html)"
+
+            package Controller {
+                
+                component DocumentController
+                component StructureController
+                component BeneficiaireController
+                component ActeurSocialController
+                
+                DocumentController ..> FOSRestBundle : <<use>>
+                StructureController ..> FOSRestBundle : <<use>>
+                BeneficiaireController ..> FOSRestBundle : <<use>>
+                ActeurSocialController ..> FOSRestBundle : <<use>>
+                
+            }
+            package Service {
+                component DocumentService
+                component StructureService [[StructureService.svg]]
+                component BeneficiaireService
+                component ActeurSocialService    
+            }
+            note left of Service : "ensemble des classes qui se chargent de remplir le service demandé"
+            package Entity 
+            note left of Entity : "ensemble des classes entités et des repository pour les requetes de données"
+
+        }
+        
+
+        package  DataAccessBundle {
+            component KnpGaufretteBundle
+            note left of KnpGaufretteBundle : "Abstraction de la couche de stockage"
+
+            component Doctrine
+            note right of Doctrine : "Couche d'accès aux données"
+        
+            component KnpUOAuth2ClientBundle
+            note left of KnpUOAuth2ClientBundle : "verify token and credentials"
+
+
+        }   
+
+
+        
+''    }
+'}
+'node Data {
+
+    database DocDepotData {
+        package Users
+        package Structure
+    }
+    database DocDepotMetaData {
+        package DocumentServer
+        package DocumentMetaData
+    }
+'}
+
+cloud Google
+cloud LaPoste
+
+FOSRestBundle --> ApiBundle
+FOSOAuthServerBundle --> UserService
+UserService --> Doctrine : "data access"
+ApiBundle --> Doctrine : "data access"
+DocumentService --> KnpGaufretteBundle  : "storage acces"
+'UserService --> KnpGaufretteBundle : ""
+KnpGaufretteBundle --> KnpUOAuth2ClientBundle
+'KnpUOAuth2ClientBundle --> FOSOAuthServerBundle
+
+
+
+Doctrine -[#12FF33]-> DocDepotData
+Doctrine -[#12FF33]-> DocDepotMetaData
+
+KnpGaufretteBundle -[#12FFFF]-> Google
+KnpGaufretteBundle -[#12FFFF]-> LaPoste
+KnpGaufretteBundle -[#12FFFF]-> DocDepotStorageBundle
+
+
+'Page --> FOSRestBundle
+'Page --> StaticResources
+@enduml

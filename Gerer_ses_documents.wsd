@@ -2,6 +2,8 @@ Gérer ses documents
 ===================
 
 @startuml
+
+
 participant Beneficiaire
 participant System
 

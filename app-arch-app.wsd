@@ -1,0 +1,62 @@
+@startuml
+
+left to right direction
+
+component DocDepotApi{
+	
+	component SiteBundle{
+
+		package ActeurSocial {
+		
+			interface getActeursocialAction <<GET REST>>
+			interface newActeursocialAction <<PUT REST>>
+			interface deleteActeursocialAction <<DELETE REST>>
+			interface editActeursocialAction <<POST REST>>
+
+			package RelationConfiance {
+				interface getBeneficiairesAction <<GET REST>>
+				interface newBeneficiairesAction <<PUT REST>>
+				interface deleteActeursocialAction <<DELETE REST>>
+				interface newBeneficiairesAction <<POST REST>>
+			}
+		}
+
+		package Beneficiaire {
+			interface getBeneficiairesAction <<GET REST>>
+			interface newBeneficiairesAction <<PUT REST>>
+			interface deleteBeneficiairesAction <<DELETE REST>>
+			interface editBeneficiairesAction <<POST REST>>
+			package Document {
+				interface newDocumentToStorage <<PUT REST>>
+				interface deleteDocumentToStorage <<DELETE REST>>
+				interface promoteDocumentAccess <<POST REST>>
+				interface revokeDocumentAccess <<POST REST>>
+			}
+		}
+
+		package Responsable {
+			interface getUserInfo <<GET REST>>
+			interface newActeurSocial <<PUT REST>>
+			interface getListActeurConfiance <<GET REST>>
+		}
+	}
+
+	component StorageBundle{
+		package managePreference{
+			interface newStorageProvider <<PUT REST>>
+			interface newStoragePreferences <<PUT REST>>
+			interface setStorageProvider <<POST REST>>
+			interface setStoragePreferences <<POST REST>>
+			note left : "les preferences permettent de configurer le type de partage préféré (par lien document ou par email)"
+		}
+		interface putDocumentToStorageProvider  <<PUT REST>>
+		interface getPublicLinkForDocumentAccess <<GET REST>>
+		note left :  "l'accès au document se fait par un lien"
+		interface getInfoForDocumentAccess <<GET REST>>
+		note left :  "l'accès au document est composé d'informations (date limite d'utilisation)"
+		interface getPublicStoreForDocumentAccess <<GET REST>>
+		note left :  "l'accès au document se fait en utilisant un email par le biais d'un accès à un espace réservé aux partages, accessible par un lien"
+	}
+	
+}
+@enduml
