@@ -56,9 +56,9 @@ Doc-Depot est un coffre-fort numérique destinée aux personnes en situation de 
 La solution Doc-Depot est déployée grâce à l'action de l'association ADILEOS.
 
 L'hébergement en production a été assurée jusqu'en 2016 par OVH.
-Depuis 2017, l'hébergement des services principaux de la solution est assuré par la direction des services d'informations de la société SopraSteria.
-La société SopraStera a proposé cet hébergement suite à la sollication de la fondation SopraSteria / Fondation de France.
-
+Depuis 2017, l'hébergement des services principaux de la solution devait être assuré par la direction des services d'informations de la société SopraSteria.
+Cependant, il a été décidé de ne pas migrer les services existants dessus pour éviter de mettre en péril le déploiement actuel de la solution dans les nouvelles structures.
+Cet environnement devra accueillir la nouvelle version de Doc-Depot.
 Cette fondation a assuré un soutien aussi financier que matériel au développement de la solution Doc-Depot.
 
 
