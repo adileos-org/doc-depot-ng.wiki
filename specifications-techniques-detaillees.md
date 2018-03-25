@@ -4,6 +4,12 @@ Spécifications techniques détaillées
 
 # Conception technique
 
+## Integration avec l'existant
+
+
+## Modularite
+
+
 
 
 # Annexes
@@ -35,5 +41,3 @@ par exemple pour le plugin https://github.com/KnpLabs/KnpPaginatorBundle
 ```shell
 composer require knplabs/knp-paginator-bundle
 ```
-
-
